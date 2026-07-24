@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../registropemex/registropemex.csproj" Id="8bb58aa8-ca7f-4354-b82a-3c8abca19f30" />
+  <Project Path="Evaluacion3.csproj" />
+</Solution>

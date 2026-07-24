@@ -1,0 +1,14 @@
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\registropemex.Properties.Resources.resources
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\registropemex.UserControl1.resources
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\registropemex.csproj.GenerateResource.cache
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\registropemex.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\registropemex.AssemblyInfoInputs.cache
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\registropemex.AssemblyInfo.cs
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\registropemex.csproj.CoreCompileInputs.cache
+C:\Users\25cl0\OneDrive\Documents\registropemex\bin\Debug\net8.0-windows\registropemex.deps.json
+C:\Users\25cl0\OneDrive\Documents\registropemex\bin\Debug\net8.0-windows\registropemex.dll
+C:\Users\25cl0\OneDrive\Documents\registropemex\bin\Debug\net8.0-windows\registropemex.pdb
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\registropemex.dll
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\refint\registropemex.dll
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\registropemex.pdb
+C:\Users\25cl0\OneDrive\Documents\registropemex\obj\Debug\net8.0-windows\ref\registropemex.dll
